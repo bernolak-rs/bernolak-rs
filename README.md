@@ -28,4 +28,5 @@
 ### Featured Project
 - [**Metabrowser**](https://github.com/bernolak-rs/metabrowser) - A high-performance browser built with Rust Actix-Web and PostgreSQL.
 - [**ParkingLotSimulator**](https://github.com/bernolak-rs/Parking-lot-simulator-in-C-) - ParkingLot simulator App
-- [**QT-Music**](https://github.com/bernolak-rs/qt_music) - QT Music Player
+- [**QuadKDTreeApp**](https://github.com/bernolak-rs/quad_kd_tree_app) - Quad tree, KD tree implementations with App used to manage POI(Points of interest)
+- [**DynamicHashFileApp**](https://github.com/bernolak-rs/database_in_java) - Dynamic hash file implementation with App used to manage POI(Points of interest)
